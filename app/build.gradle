@@ -13,11 +13,12 @@ android {
         minSdkVersion 21
         compileSdk 36
         targetSdkVersion 36
-        versionCode 9
-        versionName "0.7"
+        versionCode 10
+        versionName "0.8"
 
         String finalName = "Training_v." + defaultConfig.versionName+"_"+getDateTime()
-        setProperty("archivesBaseName", finalName);
+
+        base.archivesName.set(finalName)
     }
     buildTypes {
         release {
@@ -26,8 +27,8 @@ android {
         }
     }
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_17
-        targetCompatibility JavaVersion.VERSION_17
+        sourceCompatibility JavaVersion.VERSION_18
+        targetCompatibility JavaVersion.VERSION_18
     }
     namespace 'ru.arvalon.mytraining'
 }
